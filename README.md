@@ -5,7 +5,7 @@ A fully functional Sudoku puzzle game implemented in RISC-V Assembly language, d
 ## Course Information
 
 - **Course:** EECE 321 - Computer Architecture
-- **Authors:** Tarek, Soheil, Lana
+- **Authors:** Tarek Bshinnati, Soheil Haroun, Lana El Rajab
 - **Project:** Sudoku Puzzle Game in RISC-V Assembly
 
 ## Features
